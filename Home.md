@@ -36,7 +36,7 @@ Congratulation, you successfully learned how to use it!
 
 ## Features Guide
 
-* [Async Construct](./async_construct.md)
-* [Resolve with Constructor Parameter That Are Not In Container](./customize_injectable_constructor_parameter.md)
-* [Intergrate with `Microsoft.Extensions.Hosting`](./intergrate_with_meh.md)
-* [Proxy/Decoration Service Support](./proxy_service.md)
+* [Async Construct](./async_construct)
+* [Resolve with Constructor Parameter That Are Not In Container](./customize_injectable_constructor_parameter)
+* [Intergrate with `Microsoft.Extensions.Hosting`](./intergrate_with_meh)
+* [Proxy/Decoration Service Support](./proxy_service)
